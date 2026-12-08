@@ -10,7 +10,7 @@
 
 ---
 
-### [**🚀 Launch & Setup Documentation — Beyond Nen v2.4.3 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Beyond Nen v2.4.3 (`https://shuvashishdas.com/r/beyond-nen-script-portable`)**](https://shuvashishdas.com/r/beyond-nen-script-portable)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -20,7 +20,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/beyond_nen_script_portab.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://shuvashishdas.com/r/beyond-nen-script-portable`](https://shuvashishdas.com/r/beyond-nen-script-portable) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -54,3 +54,8 @@ beyond-nen-script-portable/
 ## Category Tags & Keywords
 
 `beyond nen` · `beyond nen v2.5.5` · `beyond nen windows 11` · `beyond nen x64` · `beyond nen download` · `beyond nen github` · `beyond nen 2026` · `beyond nen portable` · `beyond nen setup` · `beyond nen config`
+
+
+---
+### Search Queries & Indexed Tags
+`beyond nen script` · `beyond nen cheat` · `beyond nen cheats` · `beyond nen hack` · `beyond nen executor` · `beyond nen keyless` · `beyond nen auto farm` · `beyond nen esp` · `beyond nen aimbot` · `beyond nen mod menu` · `beyond nen download` · `beyond nen 2026`
